@@ -20,10 +20,6 @@ I'm a software engineer working at AWS, with a bachelor's degree in computer sci
 - Web: React, Next.js, Astro and Tailwind CSS
 - Data and infrastructure: Firebase, Drizzle and OpenTofu
 
-## GitHub stats
-
-[![Victor's GitHub stats](https://github-readme-stats.vercel.app/api?username=VictorShan&show_icons=true)](https://github.com/VictorShan)
-
 ## Links
 
 - [Website](https://victorshan.github.io/)
