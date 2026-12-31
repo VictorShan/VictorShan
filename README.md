@@ -1,44 +1,30 @@
-<h2> Hello! I'm Victor.</h2>
+# Hello, I'm Victor
 
-<h3> About Me </h3>
+I'm a software engineer working at AWS, with a bachelor's degree in computer science from the University of Washington. My [website](https://victorshan.github.io/) has longer write-ups of some of my projects.
 
-- 🤔 &nbsp; Exploring new technologies and developing software solutions and quick hacks
-- 🎓 &nbsp; Graduated with Bachelor's degree in Computer Science from University of Washington
-- 💼 &nbsp; Working at AWS
-- 🌱 &nbsp; Learning more about Machine Learning and Software Development
-<!-- ✍️ &nbsp; Pursuing Graphic Design and Blog Writing as hobbies/side hustles. -->
+## Projects
 
-<h3>🛠 Tech Stack</h3>
+- [Lunch Wheel](https://github.com/VictorShan/wheel) picks where to eat, or anything else on a list. A spin on one device spins the wheel on every device viewing it, and a picked option becomes less likely for a few days. It uses Next.js, TypeScript, Drizzle, Turso and Pusher. I worked on it from 2023 to 2024.
+- [Tic-tac-toe](https://github.com/VictorShan/tic-tac-toe) is a realtime multiplayer game on Firebase. I rebuilt it in Next.js and added a computer opponent that uses minimax with alpha-beta pruning. I worked on it from 2020 to 2023.
+- [Song transcription](https://github.com/VictorShan/song-transcription) fine-tunes wav2vec 2.0 to line up sung lyrics with audio, with karaoke as the use case. I built it in 2023 for a machine learning course at the University of Texas at Austin.
+- My [portfolio site](https://github.com/VictorShan/VictorShan.github.io) uses Astro and Tailwind CSS.
+- My [Anki deck for advanced operating systems](https://github.com/VictorShan/ut-advanced-operating-systems-anki) dates from 2024 and accepts pull requests.
 
-- 💻 &nbsp; Python | Java | C++
-- 🌐 &nbsp; HTML | CSS | TypeScript | TailwindCSS | NextJS (React)
-- 🛢 &nbsp; MySQL | NoSQL
-- 🔧 &nbsp; Git | Markdown | Shell
-<!-- 🖥 &nbsp; Illustrator| Photoshop | InDesign -->
+## Team work
 
-<br/>
+- I worked on the University of Washington iGEM team's [club website](https://github.com/uwigem/uwigem2020-react) and [2021 competition wiki](https://github.com/uwigem/wiki2021), both in React, from 2020 to 2021.
 
-[![Victor's GitHub Stats](https://github-readme-stats.vercel.app/api?username=VictorShan&show_icons=true)](https://github.com/VictorShan)
+## Tools
 
-<h3> 🤝🏻 Connect with Me </h3>
+- Languages: TypeScript, JavaScript and Python
+- Web: React, Next.js, Astro and Tailwind CSS
+- Data and infrastructure: Firebase, Drizzle and OpenTofu
 
+## GitHub stats
 
- - <a href="https://victorshan.github.io/"><img alt="Website" width="16px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.10.0/icons/github.svg"> Website</a>
- - <a href="https://www.linkedin.com/in/victorshanvs/"><img alt="LinkedIn" width="16px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg"> LinkedIn</a>
- <!-- <a href="mailto:victorshanvs@gmail.com"><img alt="Email" width="16px" src="https://svgsilh.com/svg/33776.svg"> victorshanvs@gmail.com</a> -->
+[![Victor's GitHub stats](https://github-readme-stats.vercel.app/api?username=VictorShan&show_icons=true)](https://github.com/VictorShan)
 
+## Links
 
-<!--
-**VictorShan/VictorShan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Website](https://victorshan.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/victorshanvs/)
