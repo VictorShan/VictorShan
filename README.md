@@ -1,44 +1,29 @@
-<h2> Hello! I'm Victor.</h2>
+# Hello, I'm Victor
 
-<h3> About Me </h3>
+I'm a software engineer at Amazon Web Services (AWS) in Seattle. I studied computer science and mathematics at the University of Washington.
 
-- 🤔 &nbsp; Exploring new technologies and developing software solutions and quick hacks
-- 🎓 &nbsp; Graduated with Bachelor's degree in Computer Science from University of Washington
-- 💼 &nbsp; Working at AWS
-- 🌱 &nbsp; Learning more about Machine Learning and Software Development
-<!-- ✍️ &nbsp; Pursuing Graphic Design and Blog Writing as hobbies/side hustles. -->
+## What I work on
 
-<h3>🛠 Tech Stack</h3>
+I work on distributed systems and availability: noticing when something is going wrong, recovering from it and testing that the recovery works.
 
-- 💻 &nbsp; Python | Java | C++
-- 🌐 &nbsp; HTML | CSS | TypeScript | TailwindCSS | NextJS (React)
-- 🛢 &nbsp; MySQL | NoSQL
-- 🔧 &nbsp; Git | Markdown | Shell
-<!-- 🖥 &nbsp; Illustrator| Photoshop | InDesign -->
+My org helps applications running on AWS stay available when part of the cloud has trouble. When that works, the people using those applications see less disruption.
 
-<br/>
+## Things I've built
 
-[![Victor's GitHub Stats](https://github-readme-stats.vercel.app/api?username=VictorShan&show_icons=true)](https://github.com/VictorShan)
+- [Lunch Wheel](https://github.com/VictorShan/wheel) picks where to eat, or anything else on a list, and spins in sync on every device viewing it.
+- [Tic-tac-toe](https://github.com/VictorShan/tic-tac-toe) is a realtime multiplayer game with a computer opponent.
+- [Song transcription](https://github.com/VictorShan/song-transcription) uses machine learning to line up sung lyrics with audio.
+- I also helped build the University of Washington iGEM team's [club website](https://github.com/uwigem/uwigem2020-react) and [2021 competition wiki](https://github.com/uwigem/wiki2021).
 
-<h3> 🤝🏻 Connect with Me </h3>
+## What I reach for
 
+Java, TypeScript, Python, React and AWS.
 
- - <a href="https://victorshan.github.io/"><img alt="Website" width="16px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.10.0/icons/github.svg"> Website</a>
- - <a href="https://www.linkedin.com/in/victorshanvs/"><img alt="LinkedIn" width="16px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg"> LinkedIn</a>
- <!-- <a href="mailto:victorshanvs@gmail.com"><img alt="Email" width="16px" src="https://svgsilh.com/svg/33776.svg"> victorshanvs@gmail.com</a> -->
+## GitHub stats
 
+[![Victor's GitHub contributions over the last year](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=VictorShan)](https://github.com/VictorShan)
 
-<!--
-**VictorShan/VictorShan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Links
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Website](https://victorshan.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/victorshanvs/)
